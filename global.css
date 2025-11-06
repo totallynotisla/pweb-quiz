@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+:root {
+	--red-velvet: #7b112e;
+	--muted: #f7f5f6;
+}
+body {
+	background: var(--muted);
+	font-family: Poppins, Arial;
+}
+.bv-card {
+	border: 0;
+	border-radius: 0.75rem;
+	overflow: hidden;
+	background: #fff;
+	box-shadow: 0 6px 18px rgba(23, 23, 23, 0.08);
+}
+.avatar {
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, rgba(123, 17, 46, 0.95), rgba(170, 15, 31, 0.9));
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+	font-weight: 700;
+	font-size: 40px;
+	box-shadow: 0 6px 18px rgba(123, 17, 46, 0.12);
+}
+.chip {
+	background: rgba(123, 17, 46, 0.06);
+	color: var(--red-velvet);
+	padding: 0.25rem 0.5rem;
+	border-radius: 0.375rem;
+	font-weight: 600;
+}
+.progress-bar {
+	background: var(--red-velvet);
+}
+@media (max-width: 575px) {
+	.avatar {
+		width: 96px;
+		height: 96px;
+		font-size: 32px;
+	}
+}
+
+/* subtle blue page background */
+body {
+	background-color: #eef8ff;
+}
+/* preserve white cards/sections for contrast */
+.bg-white,
+.card,
+.card-body {
+	background-color: #ffffff !important;
+}
